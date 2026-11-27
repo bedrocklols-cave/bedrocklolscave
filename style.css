@@ -201,6 +201,15 @@ select {
     color: var(--text-alt);
 }
 
+code {
+    display: block;
+    padding: 12px;
+    border: 1px dashed var(--border-alt);
+    border-radius: 4px;
+    font-size: 1.2em;
+    background-color: var(--bg-main);
+}
+
 .wrapper, .project, .gallery {
     overflow: auto;
     background-color: var(--bg-alt);
