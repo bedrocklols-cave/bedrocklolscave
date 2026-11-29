@@ -1,6 +1,6 @@
 # bedrocklol's cave
 
-![Logo](https://raw.githubusercontent.com/bedrocklols-cave/bedrocklolscave/refs/heads/main/assets/website-logo.png)
+![Logo](https://raw.githubusercontent.com/bedrocklols-cave/bedrocklolscave/refs/heads/main/favicon96x96.png)
 
 This is my personal website's template code; used to showcase my artworks, projects, and more. Available on Neocities and GitHub!
 
