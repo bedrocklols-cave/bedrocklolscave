@@ -202,13 +202,17 @@ select {
 }
 
 code {
-    display: block;
-    padding: 12px;
+    padding: 4px;
     border: 1px dashed var(--border-alt);
     border-radius: 4px;
     font-size: 1.2em;
     background-color: var(--bg-main);
     overflow: auto;
+}
+
+.code-block {
+    display: block;
+    padding: 12px;
 }
 
 .wrapper, .project, .gallery {
